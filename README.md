@@ -1,4 +1,4 @@
-#####This project explains the process of launching an AWS Linux EC2 instance from a Windows system and accessing it.
+#This project explains the process of launching an AWS Linux EC2 instance from a Windows system and accessing it.
 
 1. Launching the AWS EC2 Linux Instance
 
@@ -14,7 +14,7 @@ Configured the security group to allow SSH access on port 22.
 
 Launched the instance and noted the public IPv4 address.
 
-3. Connecting to the EC2 Instance Using PuTTY
+2. Connecting to the EC2 Instance Using PuTTY
 
 Opened PuTTY.
 
@@ -35,6 +35,6 @@ ec2-user
 Accepted the server fingerprint when prompted and connected to the EC2 instance.
 
 
-######## YT link:
+##YT link:
 
 https://youtu.be/DSujsbrqgGQ
